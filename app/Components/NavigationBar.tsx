@@ -136,7 +136,7 @@ export default function NavigationBar() {
 
   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
-  const [mobileCategories, setMobileCategories] = useState({});
+  const [mobileCategories, setMobileCategories] = useState<Record<number, boolean>>({});
 
   const closeMobileMenu = () => {
     setIsMobileMenuOpen(false);
@@ -145,7 +145,7 @@ export default function NavigationBar() {
     setMobileCategories({});
   };
 
-  const toggleMobileCategory = (id) => {
+  const toggleMobileCategory = (id: number) => {
     setMobileCategories((prev) => ({
       ...prev,
       [id]: !prev[id],

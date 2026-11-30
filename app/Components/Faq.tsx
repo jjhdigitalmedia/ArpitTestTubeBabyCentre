@@ -8,7 +8,7 @@ import React, { useState } from "react";
 import { FaPlus, FaMinus, FaSearch } from "react-icons/fa";
 
 export function Faq() {
-  const [open, setOpen] = useState(1);
+  const [open, setOpen] = useState<number | null>(1);
   const [search, setSearch] = useState("");
 
   const qna = [
@@ -64,7 +64,7 @@ export function Faq() {
     },
   ];
 
-  const handleOpen = (id) => {
+  const handleOpen = (id: number) => {
     setOpen(open === id ? null : id);
   };
 

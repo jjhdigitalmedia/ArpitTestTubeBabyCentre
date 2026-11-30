@@ -13,10 +13,12 @@ import {
   FaClock,
 } from "react-icons/fa";
 
+import type { FormEvent } from "react";
+
 const BookAppointmentHome = () => {
   const [loading, setLoading] = useState(false);
 
-  const onSubmit = async (event) => {
+  const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
     if (loading) return;
