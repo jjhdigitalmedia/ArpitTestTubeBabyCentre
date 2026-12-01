@@ -25,7 +25,7 @@ import {
   AiOutlineGlobal,
   AiOutlineProfile,
 } from "react-icons/ai";
-import AboutDrVandanaBansal from "./AboutDrVandanaBansal";
+import AboutDrVandanaBansal from "./AboutDrVandanaBansal.jsx";
 
 const navigation = [
   {

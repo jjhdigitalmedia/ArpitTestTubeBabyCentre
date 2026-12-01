@@ -73,7 +73,7 @@ const TreatmentData = [
 
 const Treatements = () => {
   return (
-    <section className="treatment-section relative overflow-hidden bg-[#faf8f9] py-16 md:py-24">
+    <section className="treatment-section w-full relative overflow-hidden bg-[#faf8f9] py-16 md:py-24">
 
       {/* Decorative Background */}
       <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-rose-100/60 blur-3xl pointer-events-none" />
