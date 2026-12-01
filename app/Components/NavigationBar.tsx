@@ -155,7 +155,7 @@ export default function NavigationBar() {
     setMobileCategories({});
   };
 
-  const toggleMobileCategory = (id: number) => {
+  const toggleMobileCategory = (id: string) => {
     setMobileCategories((prev) => ({
       ...prev,
       [id]: !prev[id],
