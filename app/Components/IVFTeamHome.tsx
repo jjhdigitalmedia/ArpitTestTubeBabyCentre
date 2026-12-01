@@ -1,206 +1,263 @@
-
 "use client";
 
-import { useRef } from "react";
 import Image from "next/image";
 
-import DrVandanaPic from "../../public/DrVandanaPic.jpg";
-import DrArpitPic from "../../public/images/IVFTeamPic/DrArpitPic.png";
-import DrAnjulaPic from "../../public/images/IVFTeamPic/DrAnjulaPic.png";
-import DrHarshitPic from "../../public/images/IVFTeamPic/DrHarshitPic.jpg";
-import DrSakshiPic from "../../public/images/IVFTeamPic/DrSakshiPic.jpg";
-import DrShipraPic from "../../public/images/IVFTeamPic/DrShipraPic.jpg";
-import MrsMamtaPic from "../../public/images/IVFTeamPic/MrsMamtaPic.jpg";
+interface TeamMember {
+  id: number;
+  img: string;
+  title: string;
+  desc: string;
+  role: string;
+}
 
-const data = [
+const teamMembers: TeamMember[] = [
   {
     id: 1,
-    img: DrVandanaPic,
+    img: "/DrVandanaPic.jpg",
     title: "Dr. Vandana Bansal",
     desc: "MS, D.Phil (Gold Medalist), DGO, FCGP",
     role: "Infertility & IVF Specialist",
   },
   {
     id: 2,
-    img:DrArpitPic,
+    img: "/images/IVFTeamPic/DrArpitPic.png",
     title: "Dr. Arpit Bansal",
     desc: "MBBS, MS, FMAS, FCS",
     role: "Laparoscopic Surgeon",
   },
   {
     id: 3,
-    img: MrsMamtaPic,
+    img: "/images/IVFTeamPic/MrsMamtaPic.jpg",
     title: "Mrs. Mamta Tiwari",
     desc: "M.Sc. (Medical Microbiology)",
     role: "IVF Laboratory",
   },
   {
     id: 4,
-    img: DrAnjulaPic,
+    img: "/images/IVFTeamPic/DrAnjulaPic.png",
     title: "Dr. Anjula Sahai",
     desc: "MBBS, DGO, FCPS",
     role: "Senior Gynaecologist",
   },
   {
     id: 5,
-    img: DrSakshiPic,
+    img: "/images/IVFTeamPic/DrSakshiPic.jpg",
     title: "Dr. Sakshi Bansal",
     desc: "MBBS, MD (Paediatrics)",
     role: "Paediatrician",
   },
   {
     id: 6,
-    img: DrHarshitPic,
+    img: "/images/IVFTeamPic/DrHarshitPic.jpg",
     title: "Dr. Harshit Bansal",
     desc: "MBBS, MD Radio Diagnosis (UCMS)",
     role: "Radiologist",
   },
   {
     id: 7,
-    img: DrShipraPic,
+    img: "/images/IVFTeamPic/DrShipraPic.jpg",
     title: "Dr. Shipra Verma",
     desc: "MD, CGO, OBS & Gynae",
     role: "Gynaecologist",
   },
 ];
 
-export default function IVFTeamHome() {
-const sliderRef = useRef<HTMLDivElement>(null);
-  // Duplicate cards for seamless infinite animation
-  const sliderData = [...data, ...data];
-
-  const handleMouseEnter = () => {
-  const slider = sliderRef.current;
-
-  if (slider) {
-    slider.style.animationPlayState = "paused";
-  }
-};
-
-const handleMouseLeave = () => {
-  const slider = sliderRef.current;
-
-  if (slider) {
-    slider.style.animationPlayState = "running";
-  }
-};
-
+function TeamCard({ member }: { member: TeamMember }) {
   return (
-    <section className="relative overflow-hidden w-full bg-rose-900 py-16 md:py-10">
+    <article className="ivf-team-card">
+      <div className="ivf-team-image">
+        <Image
+          src={member.img}
+          alt={member.title}
+          fill
+          sizes="(max-width: 480px) 78vw, (max-width: 768px) 290px, 320px"
+          draggable={false}
+          className="object-cover object-center transition-transform duration-500 hover:scale-105"
+        />
+      </div>
 
-      {/* Background Decoration */}
-      <div className="absolute top-0 left-0 w-72 h-72 bg-rose-800/30 rounded-full blur-3xl pointer-events-none" />
+      <div className="px-4 pb-5 pt-5 sm:px-5">
+        <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.15em] text-rose-800 sm:text-xs">
+          {member.role}
+        </p>
 
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-black/20 rounded-full blur-3xl pointer-events-none" />
+        <h3 className="text-xl font-semibold leading-tight text-gray-900 sm:text-2xl">
+          {member.title}
+        </h3>
 
-      <div className="relative w-full z-10">
+        <p className="mt-3 min-h-12 text-sm leading-6 text-gray-500">
+          {member.desc}
+        </p>
 
+        <div className="mt-5 flex items-center gap-2">
+          <span className="h-[2px] w-8 rounded-full bg-rose-800" />
+          <span className="text-[11px] font-medium text-gray-400 sm:text-xs">
+            Arpit Test Tube Baby Centre
+          </span>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+export default function IVFTeamHome() {
+  return (
+    <section className="ivf-team-section relative w-full overflow-x-clip bg-rose-900 py-14 sm:py-16 lg:py-20">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-rose-800/40 blur-3xl"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-28 -right-20 h-96 w-96 rounded-full bg-black/25 blur-3xl"
+      />
+
+      <div className="relative z-10">
         {/* Section Heading */}
-        <div className="text-center px-5 mb-12 md:mb-16">
-          <h2 className="text-3xl md:text-5xl font-semibold text-white tracking-wide">
-            Our IVF <span>Team</span>
+        <div className="mb-10 px-5 text-center sm:mb-14">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.25em] text-rose-200 sm:text-sm">
+            Expertise with compassion
+          </p>
+
+          <h2 className="text-3xl font-semibold tracking-wide text-white sm:text-4xl md:text-5xl">
+            Our IVF <span className="text-rose-100">Team</span>
           </h2>
 
-          <div className="w-20 h-1 bg-rose-300 rounded-full mx-auto mt-5" />
+          <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-rose-300" />
 
-          <p className="max-w-3xl mx-auto text-rose-100/80 text-sm md:text-base leading-7 mt-6">
-            A dedicated team of experienced specialists and
-            healthcare professionals working together to
-            support every step of your fertility journey
-            with expertise, compassion and care.
+          <p className="mx-auto mt-6 max-w-3xl text-sm leading-7 text-rose-100/80 sm:text-base sm:leading-8">
+            A dedicated team of experienced specialists and healthcare
+            professionals working together to support every step of your
+            fertility journey with expertise, compassion and care.
           </p>
         </div>
 
         {/* Moving Cards */}
-        <div
-          className="w-full overflow-hidden"
-          onMouseEnter={handleMouseEnter}
-          onMouseLeave={handleMouseLeave}
-        >
-          <div
-            ref={sliderRef}
-            className="flex w-max gap-5 md:gap-7 animate-ivf-scroll"
-          >
-            {sliderData.map((item, index) => (
-              <div
-                key={`${item.id}-${index}`}
-                className="w-[270px] sm:w-[290px] md:w-[320px] flex-shrink-0 bg-white rounded-2xl p-1 md:p-5 shadow-xl border border-white/20"
-              >
+        <div className="ivf-marquee-viewport w-full min-w-0">
+          <div className="ivf-marquee-track">
+            <div className="ivf-marquee-group">
+              {teamMembers.map((member) => (
+                <TeamCard key={member.id} member={member} />
+              ))}
+            </div>
 
-                {/* Image */}
-                <div className="relative h-[250px] md:h-[280px] overflow-hidden rounded-xl bg-gray-100">
-                  <Image
-                    src={item.img}
-                    alt={item.title}
-                    fill
-                    sizes="(max-width: 640px) 270px, (max-width: 768px) 290px, 320px"
-                    draggable={false}
-                    className="object-cover object-center transition-transform duration-500 hover:scale-105"
-                  />
-                </div>
-
-                {/* Content */}
-                <div className="pt-5 m-3 px-1">
-                  <p className="text-xs text-rose-800 font-semibold uppercase tracking-widest mb-2">
-                    {item.role}
-                  </p>
-
-                  <h3 className="text-xl md:text-2xl font-semibold text-gray-900 leading-tight">
-                    {item.title}
-                  </h3>
-
-                  <p className="text-sm text-gray-500 mt-3 leading-6 min-h-[48px]">
-                    {item.desc}
-                  </p>
-
-                  <div className="mt-5 flex items-center gap-2">
-                    <span className="w-8 h-[2px] bg-rose-800 rounded-full" />
-
-                    <span className="text-xs text-gray-400 font-medium">
-                      Arpit Test Tube Baby Centre
-                    </span>
-                  </div>
-                </div>
-              </div>
-            ))}
+            <div className="ivf-marquee-group" aria-hidden="true">
+              {teamMembers.map((member) => (
+                <TeamCard key={`duplicate-${member.id}`} member={member} />
+              ))}
+            </div>
           </div>
         </div>
 
         {/* Footer */}
-        <div className="text-center mt-12 px-5">
-          <p className="text-rose-100/70 text-xs md:text-sm tracking-wide">
+        <div className="mt-10 px-5 text-center sm:mt-14">
+          <p className="text-xs tracking-wide text-rose-100/70 sm:text-sm">
             Dedicated to your health, your family and your future.
           </p>
         </div>
       </div>
 
-      {/* Animation CSS */}
-      <style jsx>{`
-        @keyframes ivfScroll {
-          from {
-            transform: translateX(0);
-          }
+      <style>{`
+        .ivf-team-section {
+          max-width: 100%;
+          isolation: isolate;
+        }
 
+        .ivf-marquee-viewport {
+          overflow: hidden;
+          overflow: clip;
+          contain: layout paint;
+        }
+
+        .ivf-marquee-track {
+          display: flex;
+          width: max-content;
+          max-width: none;
+          animation: ivf-team-scroll 42s linear infinite;
+          will-change: transform;
+          transform: translate3d(0, 0, 0);
+        }
+
+        .ivf-marquee-group {
+          display: flex;
+          flex: 0 0 auto;
+          align-items: stretch;
+          gap: 20px;
+          padding-right: 20px;
+        }
+
+        .ivf-team-card {
+          width: 290px;
+          flex: 0 0 290px;
+          overflow: hidden;
+          border: 1px solid rgba(255, 255, 255, 0.55);
+          border-radius: 18px;
+          background: #fff;
+          box-shadow: 0 18px 42px rgba(0, 0, 0, 0.16);
+        }
+
+        .ivf-team-image {
+          position: relative;
+          height: 250px;
+          margin: 5px 5px 0;
+          overflow: hidden;
+          border-radius: 13px;
+          background: #f3f4f6;
+        }
+
+        .ivf-marquee-viewport:hover .ivf-marquee-track,
+        .ivf-marquee-viewport:focus-within .ivf-marquee-track {
+          animation-play-state: paused;
+        }
+
+        @keyframes ivf-team-scroll {
+          from {
+            transform: translate3d(0, 0, 0);
+          }
           to {
-            transform: translateX(-50%);
+            transform: translate3d(-50%, 0, 0);
           }
         }
 
-        .animate-ivf-scroll {
-          animation: ivfScroll 35s linear infinite;
-          width: max-content;
-          will-change: transform;
+        @media (min-width: 768px) {
+          .ivf-team-card {
+            width: 320px;
+            flex-basis: 320px;
+          }
+
+          .ivf-team-image {
+            height: 280px;
+          }
+
+          .ivf-marquee-group {
+            gap: 28px;
+            padding-right: 28px;
+          }
         }
 
         @media (max-width: 767px) {
-          .animate-ivf-scroll {
-            animation-duration: 28s;
+          .ivf-marquee-track {
+            animation-duration: 34s;
+          }
+
+          .ivf-team-card {
+            width: min(78vw, 290px);
+            flex-basis: min(78vw, 290px);
+          }
+
+          .ivf-team-image {
+            height: 230px;
           }
         }
 
         @media (prefers-reduced-motion: reduce) {
-          .animate-ivf-scroll {
+          .ivf-marquee-track {
             animation: none;
+            transform: none;
+          }
+
+          .ivf-marquee-group[aria-hidden="true"] {
+            display: none;
           }
         }
       `}</style>
