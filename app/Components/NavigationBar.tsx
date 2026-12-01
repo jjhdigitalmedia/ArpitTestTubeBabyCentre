@@ -146,7 +146,8 @@ export default function NavigationBar() {
 
   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
-  const [mobileCategories, setMobileCategories] = useState<Record<number, boolean>>({});
+  // const [mobileCategories, setMobileCategories] = useState<Record<number, boolean>>({});
+  const [mobileCategories, setMobileCategories] = useState<Record<string, boolean>>({});
 
   const closeMobileMenu = () => {
     setIsMobileMenuOpen(false);
