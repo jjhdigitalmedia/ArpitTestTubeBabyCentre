@@ -80,7 +80,7 @@ export default function Youtube() {
         {/* Section Heading */}
         <div className="mb-10 text-center md:mb-14">
           <h2 className="text-3xl font-extrabold uppercase tracking-tight text-[#9d174d] sm:text-4xl md:text-5xl">
-            Women's Health &amp; Wellness
+            Patients Education
           </h2>
           <p className="mx-auto mt-4 max-w-4xl text-sm leading-relaxed text-gray-600 md:text-base">
             Explore expert insights, women's health awareness, fertility guidance and informative videos with Dr. Vandana Bansal. Watch and learn about your health at every stage of life.
