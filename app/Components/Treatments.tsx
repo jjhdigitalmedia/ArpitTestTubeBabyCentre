@@ -9,12 +9,12 @@ import {
 } from "react-icons/fi";
 
 import iui from "../../public/iui.png";
-// import IVFet from "../assets/icons/Treatment/IVFet.png";
-// import icsi from "../assets/icons/Treatment/icsi.png";
-// import IMSI from "../assets/icons/Treatment/IMSI.png";
-// import embryo from "../assets/icons/Treatment/embryo.png";
-// import lasehatching from "../assets/icons/Treatment/lasehatching.png";
-// import Sonography from "../assets/icons/Treatment/Sonography.png";
+import IVFet from "../../public/images/TreatmentsIcons/IVFet.png";
+import icsi from "../../public/images/TreatmentsIcons/icsi.png";
+import IMSI from "../../public/images/TreatmentsIcons/IMSI.png";
+import embryo from "../../public/images/TreatmentsIcons/embryo.png";
+import lasehatching from "../../public/images/TreatmentsIcons/lasehatching.png";
+import Sonography from "../../public/images/TreatmentsIcons/Sonography.png";
 import MoreIcon from "../../public/MoreIcon.png";
 
 // import "../Style/Style.css";
@@ -28,42 +28,42 @@ const TreatmentData = [
       "A fertility treatment that helps sperm reach the egg more effectively.",
   },
   {
-    img: iui,
+    img: IVFet,
     link: "/treatments/ivf-et",
     heading: "IVF-ET",
     description:
       "An advanced fertility procedure involving fertilisation outside the body.",
   },
   {
-    img: iui,
+    img: icsi,
     link: "/treatments/icsi",
     heading: "ICSI Treatment",
     description:
       "A specialised technique where a single sperm is injected into an egg.",
   },
   {
-    img: iui,
+    img: IMSI,
     link: "/treatments/imsi",
     heading: "IMSI Treatment",
     description:
       "Advanced sperm selection using high-magnification imaging.",
   },
   {
-    img: iui,
+    img: embryo,
     link: "/treatments/embryo-donation",
     heading: "Embryo Monitoring",
     description:
       "Careful observation of embryo development during IVF treatment.",
   },
   {
-    img: iui,
+    img: lasehatching,
     link: "/treatments/laser-assisted",
     heading: "Laser Assisted Hatching",
     description:
       "A specialised laboratory technique used in selected IVF cases.",
   },
   {
-    img: iui,
+    img: Sonography,
     link: "/treatments/sonography",
     heading: "Sonography",
     description:
@@ -95,7 +95,7 @@ const Treatements = () => {
           <h2 className="font-asap text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
             Specialized{" "}
             <span className="text-rose-800">
-              Fertility Services
+              Fertility Treatments
             </span>
           </h2>
 
@@ -119,7 +119,7 @@ const Treatements = () => {
             >
 
               {/* Image Area */}
-              <div className="relative h-36 sm:h-44 md:h-48 bg-gradient-to-br from-white to-gray-300 flex items-center justify-center p-5 md:p-7 overflow-hidden">
+              <div className="relative h-36 sm:h-44 md:h-48 bg-gradient-to-br from-white to-rose-50 flex items-center justify-center p-5 md:p-7 overflow-hidden">
                 <div className="absolute w-32 h-32 bg-white/70 rounded-full group-hover:scale-125 transition-transform duration-500" />
 
                 <Image
