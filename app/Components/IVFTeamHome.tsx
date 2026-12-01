@@ -5,12 +5,12 @@ import { useRef } from "react";
 import Image from "next/image";
 
 import DrVandanaPic from "../../public/DrVandanaPic.jpg";
-import DrArpitPic from "../assets/IVFTeamPic/DrArpitPic.png";
-import DrAnjulaPic from "../assets/IVFTeamPic/DrAnjulaPic.png";
-import DrHarshitPic from "../assets/IVFTeamPic/DrHarshitPic.jpg";
-import DrSakshiPic from "../assets/IVFTeamPic/DrSakshiPic.jpg";
-import DrShipraPic from "../assets/IVFTeamPic/DrShipraPic.jpg";
-import MrsMamtaPic from "../assets/IVFTeamPic/MrsMamtaPic.jpg";
+// import DrArpitPic from "../assets/IVFTeamPic/DrArpitPic.png";
+// import DrAnjulaPic from "../assets/IVFTeamPic/DrAnjulaPic.png";
+// import DrHarshitPic from "../assets/IVFTeamPic/DrHarshitPic.jpg";
+// import DrSakshiPic from "../assets/IVFTeamPic/DrSakshiPic.jpg";
+// import DrShipraPic from "../assets/IVFTeamPic/DrShipraPic.jpg";
+// import MrsMamtaPic from "../assets/IVFTeamPic/MrsMamtaPic.jpg";
 
 const data = [
   {
@@ -65,22 +65,25 @@ const data = [
 ];
 
 export default function IVFTeamHome() {
-  const sliderRef = useRef(null);
-
+const sliderRef = useRef<HTMLDivElement>(null);
   // Duplicate cards for seamless infinite animation
   const sliderData = [...data, ...data];
 
   const handleMouseEnter = () => {
-    if (sliderRef.current) {
-      sliderRef.current.style.animationPlayState = "paused";
-    }
-  };
+  const slider = sliderRef.current;
 
-  const handleMouseLeave = () => {
-    if (sliderRef.current) {
-      sliderRef.current.style.animationPlayState = "running";
-    }
-  };
+  if (slider) {
+    slider.style.animationPlayState = "paused";
+  }
+};
+
+const handleMouseLeave = () => {
+  const slider = sliderRef.current;
+
+  if (slider) {
+    slider.style.animationPlayState = "running";
+  }
+};
 
   return (
     <section className="relative overflow-hidden bg-rose-900 py-16 md:py-10">

@@ -23,7 +23,9 @@ import {
 // TREATMENTS & TEST EVALUATION DATA
 // --------------------------------------------------
 
-const serviceCategories = [
+const serviceCategories: ServiceCategory[] = [
+
+// const serviceCategories = [
   {
     id: "self-fertility",
     title: "Self Fertility Treatments (IVF/ICSI)",
@@ -107,6 +109,14 @@ const serviceCategories = [
     ],
   },
 ];
+type ServiceCategory = {
+  id: string;
+  title: string;
+  items: {
+    label: string;
+    to: string;
+  }[];
+};
 
 const aboutLinks = [
   { label: "Our Founder", to: "/our-founders" },
