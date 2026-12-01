@@ -54,7 +54,7 @@ export default function HomeHero() {
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link href="/contact" className="group inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#9d174d] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(157,23,77,0.22)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#831843] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9d174d]">
+              <Link href="/book-appointment" className="group inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#9d174d] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(157,23,77,0.22)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#831843] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9d174d]">
                 Book a Consultation
                 <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
               </Link>

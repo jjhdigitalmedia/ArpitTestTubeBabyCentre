@@ -17,7 +17,6 @@ const About = () => {
   const akSpecializations = [
     "General Surgery",
     "Male Infertility",
-    "Hospital Founder",
   ];
 
   const specializationStyle =

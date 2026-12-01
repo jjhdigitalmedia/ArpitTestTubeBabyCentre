@@ -5,6 +5,7 @@ import IVFTeamHome from "./Components/IVFTeamHome";
 import Treatements from "./Components/Treatments";
 import BookAppointmentHome from "./Components/BookAppointmentHome";
 import Faq from "./Components/Faq";
+import Youtube from "./Components/Youtube";
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
       <Treatements/>
       <About/>
       <IVFTeamHome/>
+      <Youtube/>
       <BookAppointmentHome/>
       <Faq/>
 

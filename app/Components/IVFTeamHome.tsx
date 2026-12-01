@@ -5,12 +5,12 @@ import { useRef } from "react";
 import Image from "next/image";
 
 import DrVandanaPic from "../../public/DrVandanaPic.jpg";
-// import DrArpitPic from "../assets/IVFTeamPic/DrArpitPic.png";
-// import DrAnjulaPic from "../assets/IVFTeamPic/DrAnjulaPic.png";
-// import DrHarshitPic from "../assets/IVFTeamPic/DrHarshitPic.jpg";
-// import DrSakshiPic from "../assets/IVFTeamPic/DrSakshiPic.jpg";
-// import DrShipraPic from "../assets/IVFTeamPic/DrShipraPic.jpg";
-// import MrsMamtaPic from "../assets/IVFTeamPic/MrsMamtaPic.jpg";
+import DrArpitPic from "../../public/images/IVFTeamPic/DrArpitPic.png";
+import DrAnjulaPic from "../../public/images/IVFTeamPic/DrAnjulaPic.png";
+import DrHarshitPic from "../../public/images/IVFTeamPic/DrHarshitPic.jpg";
+import DrSakshiPic from "../../public/images/IVFTeamPic/DrSakshiPic.jpg";
+import DrShipraPic from "../../public/images/IVFTeamPic/DrShipraPic.jpg";
+import MrsMamtaPic from "../../public/images/IVFTeamPic/MrsMamtaPic.jpg";
 
 const data = [
   {
@@ -22,42 +22,42 @@ const data = [
   },
   {
     id: 2,
-    img:DrVandanaPic,
+    img:DrArpitPic,
     title: "Dr. Arpit Bansal",
     desc: "MBBS, MS, FMAS, FCS",
     role: "Laparoscopic Surgeon",
   },
   {
     id: 3,
-    img: DrVandanaPic,
+    img: MrsMamtaPic,
     title: "Mrs. Mamta Tiwari",
     desc: "M.Sc. (Medical Microbiology)",
     role: "IVF Laboratory",
   },
   {
     id: 4,
-    img: DrVandanaPic,
+    img: DrAnjulaPic,
     title: "Dr. Anjula Sahai",
     desc: "MBBS, DGO, FCPS",
     role: "Senior Gynaecologist",
   },
   {
     id: 5,
-    img: DrVandanaPic,
+    img: DrSakshiPic,
     title: "Dr. Sakshi Bansal",
     desc: "MBBS, MD (Paediatrics)",
     role: "Paediatrician",
   },
   {
     id: 6,
-    img: DrVandanaPic,
+    img: DrHarshitPic,
     title: "Dr. Harshit Bansal",
     desc: "MBBS, MD Radio Diagnosis (UCMS)",
     role: "Radiologist",
   },
   {
     id: 7,
-    img: DrVandanaPic,
+    img: DrShipraPic,
     title: "Dr. Shipra Verma",
     desc: "MD, CGO, OBS & Gynae",
     role: "Gynaecologist",
@@ -86,14 +86,14 @@ const handleMouseLeave = () => {
 };
 
   return (
-    <section className="relative overflow-hidden bg-rose-900 py-16 md:py-10">
+    <section className="relative overflow-hidden w-full bg-rose-900 py-16 md:py-10">
 
       {/* Background Decoration */}
       <div className="absolute top-0 left-0 w-72 h-72 bg-rose-800/30 rounded-full blur-3xl pointer-events-none" />
 
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-black/20 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="relative z-10">
+      <div className="relative w-full z-10">
 
         {/* Section Heading */}
         <div className="text-center px-5 mb-12 md:mb-16">
