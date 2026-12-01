@@ -1,8 +1,11 @@
 import React from 'react'
+import BookAppointmentHome from '../Components/BookAppointmentHome'
 
 const page = () => {
   return (
-    <div>book appointment</div>
+    <div>
+<BookAppointmentHome/>
+    </div>
   )
 }
 
