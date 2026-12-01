@@ -119,11 +119,11 @@ export default function HomeHero() {
           </div>
         </div>
 
-        <div className="border-t border-[#f0e4e9] bg-white/75">
-          <div className="mx-auto flex max-w-[1380px] flex-wrap items-center justify-center gap-x-8 gap-y-3 px-5 py-5 text-center text-xs font-semibold tracking-wide text-[#76666e] sm:gap-x-12 sm:px-8 sm:text-sm lg:px-12">
+        <div className="border-t border-[#f0e4e9] bg-rose-900">
+          <div className="mx-auto flex max-w-[1380px] flex-wrap items-center justify-center gap-x-8 gap-y-3 px-5 py-5 text-center text-xs font-semibold tracking-wide text-white sm:gap-x-12 sm:px-8 sm:text-sm lg:px-12">
             {trustPoints.map((point) => (
               <span key={point} className="inline-flex items-center gap-2">
-                <CheckCircle2 size={16} className="text-[#9d174d]" />
+                <CheckCircle2 size={16} className="text-white" />
                 {point}
               </span>
             ))}
