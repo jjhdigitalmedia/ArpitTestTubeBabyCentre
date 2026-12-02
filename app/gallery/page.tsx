@@ -3,6 +3,12 @@
 import React, { useMemo, useState } from "react";
 import Image from "next/image";
 
+import type { Metadata } from "next";
+
+const SITE_URL = "https://YOUR-DOMAIN.in";
+
+
+
 // import A from "/images/gallery/AwardsPhotos/A.jpg";
 // import B from "/images/gallery/AwardsPhotos/B.jpg";
 // import C from "/images/gallery/AwardsPhotos/C.jpg";
@@ -118,6 +124,124 @@ const galleryItems: GalleryItem[] = [
   //   { id: 44, src: SocialActA, category: "Social Activities", title: "" },
 ];
 
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+
+  title:
+    "IVF Centre Gallery in Prayagraj | Arpit Test Tube Baby Centre",
+
+  description:
+    "Explore the gallery of Arpit Test Tube Baby Centre, Prayagraj, featuring our medical team, IVF facilities, laboratory, infrastructure and healthcare activities.",
+
+  keywords: [
+    "IVF Centre Gallery in Prayagraj",
+    "Arpit Test Tube Baby Centre Photos",
+    "IVF Centre Photos Prayagraj",
+    "IVF Lab in Prayagraj",
+    "IVF Centre Infrastructure",
+    "IVF Medical Team Photos",
+    "Fertility Centre Gallery",
+    "Best IVF Centre in Prayagraj",
+    "Infertility Specialist in Prayagraj",
+  ],
+
+  authors: [
+    { name: "Arpit Test Tube Baby Centre" },
+  ],
+
+  publisher: "Arpit Test Tube Baby Centre",
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    },
+  },
+
+  alternates: {
+    canonical: "/gallery",
+  },
+
+  openGraph: {
+    title:
+      "Gallery | Arpit Test Tube Baby Centre, Prayagraj",
+
+    description:
+      "Take a look inside Arpit Test Tube Baby Centre through photographs of our doctors, medical team, IVF facilities and healthcare activities.",
+
+    url: `${SITE_URL}/gallery`,
+    siteName: "Arpit Test Tube Baby Centre",
+    locale: "en_IN",
+    type: "website",
+
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Arpit Test Tube Baby Centre Gallery",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Gallery | Arpit Test Tube Baby Centre",
+    description:
+      "Explore our IVF centre, medical facilities, doctors and healthcare gallery in Prayagraj.",
+    images: ["/og-image.jpg"],
+  },
+};
+
+
+
+const gallerySchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE_URL}/gallery#webpage`,
+      url: `${SITE_URL}/gallery`,
+      name: "Gallery | Arpit Test Tube Baby Centre",
+      description:
+        "Explore photographs of the medical team, IVF facilities, infrastructure and healthcare activities at Arpit Test Tube Baby Centre, Prayagraj.",
+
+      isPartOf: {
+        "@id": `${SITE_URL}/#website`,
+      },
+
+      mainEntity: {
+        "@id": `${SITE_URL}/gallery#imagegallery`,
+      },
+
+      inLanguage: "en-IN",
+    },
+
+    {
+      "@type": "ImageGallery",
+      "@id": `${SITE_URL}/gallery#imagegallery`,
+      name: "Arpit Test Tube Baby Centre Photo Gallery",
+      description:
+        "A collection of photographs showcasing the doctors, medical team, IVF facilities and activities at Arpit Test Tube Baby Centre.",
+
+      url: `${SITE_URL}/gallery`,
+
+      about: {
+        "@id": `${SITE_URL}/#clinic`,
+      },
+
+      provider: {
+        "@id": `${SITE_URL}/#clinic`,
+      },
+    },
+  ],
+};
+
+
 const categories = [
   "All",
   "Hospital",
@@ -154,7 +278,15 @@ export default function Gallery() {
 
   return (
     <main className="min-h-screen bg-[#f1f1f1] text-slate-900">
+
       {/* Hero */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(gallerySchema).replace(/</g, "\\u003c"),
+        }}
+      />
+
       <section className="relative overflow-hidden bg-white">
         <div className="mx-auto flex w-11/12 flex-wrap px-5 py-20 sm:px-8 md:w-4/5 lg:px-12 lg:py-28">
           <div className="mx-w my-10 text-center md:my-40 md:mr-20">
@@ -189,11 +321,10 @@ export default function Gallery() {
               <button
                 key={category}
                 onClick={() => setActiveCategory(category)}
-                className={`rounded-full border-[1px] border-pink-800 px-5 py-2.5 text-sm font-medium transition-all duration-300 ${
-                  active
-                    ? "border-pink-800 bg-pink-800 text-white shadow-lg shadow-pink-900/15"
-                    : "border-slate-300 bg-white text-slate-600 hover:border-pink-200 hover:text-pink-800"
-                }`}
+                className={`rounded-full border-[1px] border-pink-800 px-5 py-2.5 text-sm font-medium transition-all duration-300 ${active
+                  ? "border-pink-800 bg-pink-800 text-white shadow-lg shadow-pink-900/15"
+                  : "border-slate-300 bg-white text-slate-600 hover:border-pink-200 hover:text-pink-800"
+                  }`}
               >
                 {category}
               </button>

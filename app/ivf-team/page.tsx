@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -14,17 +13,244 @@ import {
   Stethoscope,
   Users,
 } from "lucide-react";
+import type { Metadata } from "next";
+
+// export const metadata: Metadata = {
+//   title: "Our Medical Team | Arpit Test Tube Baby Centre",
+//   description:
+//     "Meet the experienced doctors and healthcare professionals at Arpit Test Tube Baby Centre, providing personalised fertility, women's and comprehensive healthcare.",
+//   openGraph: {
+//     title: "Meet Our Expert Medical Team",
+//     description:
+//       "Get to know the doctors and healthcare professionals behind your care at Arpit Test Tube Baby Centre.",
+//   },
+// };
+
+
+
+const SITE_URL = "https://arpitivf.com";
 
 export const metadata: Metadata = {
-  title: "Our Medical Team | Arpit Test Tube Baby Centre",
+  metadataBase: new URL(SITE_URL),
+
+  title:
+    "Our IVF Team | Experienced Fertility Doctors in Prayagraj",
+
   description:
-    "Meet the experienced doctors and healthcare professionals at Arpit Test Tube Baby Centre, providing personalised fertility, women's and comprehensive healthcare.",
+    "Meet the experienced IVF doctors, fertility specialists, gynaecologists and medical professionals at Arpit Test Tube Baby Centre, Prayagraj, led by Dr. Vandana Bansal.",
+
+  keywords: [
+    "IVF Doctors in Prayagraj",
+    "IVF Specialist Team in Prayagraj",
+    "Fertility Specialists in Prayagraj",
+    "Infertility Specialist in Prayagraj",
+    "Best IVF Centre in Prayagraj",
+    "Dr Vandana Bansal",
+    "IVF Medical Team",
+    "Gynaecologist in Prayagraj",
+    "Fertility Doctors",
+    "IVF Specialist Doctors",
+  ],
+
+  authors: [
+    { name: "Arpit Test Tube Baby Centre" },
+  ],
+
+  publisher: "Arpit Test Tube Baby Centre",
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    },
+  },
+
+  alternates: {
+    canonical: "/our-ivf-team",
+  },
+
   openGraph: {
-    title: "Meet Our Expert Medical Team",
+    title:
+      "Meet Our IVF & Medical Team | Arpit Test Tube Baby Centre",
+
     description:
-      "Get to know the doctors and healthcare professionals behind your care at Arpit Test Tube Baby Centre.",
+      "Get to know our team of IVF specialists, gynaecologists, surgeons and healthcare professionals dedicated to fertility and comprehensive patient care in Prayagraj.",
+
+    url: `${SITE_URL}/our-ivf-team`,
+    siteName: "Arpit Test Tube Baby Centre",
+    locale: "en_IN",
+    type: "website",
+
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Our IVF Medical Team - Arpit Test Tube Baby Centre",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Our IVF Team | Arpit Test Tube Baby Centre",
+    description:
+      "Meet our experienced IVF specialists and medical professionals in Prayagraj.",
+    images: ["/og-image.jpg"],
   },
 };
+
+
+const teamSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/our-ivf-team#webpage`,
+      url: `${SITE_URL}/our-ivf-team`,
+      name: "Our IVF Team | Arpit Test Tube Baby Centre",
+      description:
+        "Meet the doctors, IVF specialists and healthcare professionals at Arpit Test Tube Baby Centre, Prayagraj.",
+      isPartOf: {
+        "@id": `${SITE_URL}/#website`,
+      },
+      mainEntity: {
+        "@id": `${SITE_URL}/our-ivf-team#team`,
+      },
+      inLanguage: "en-IN",
+    },
+
+    {
+      "@type": "ItemList",
+      "@id": `${SITE_URL}/our-ivf-team#team`,
+      name: "Our IVF and Medical Team",
+      description:
+        "Meet the medical professionals at Arpit Test Tube Baby Centre.",
+      numberOfItems: 7,
+      itemListOrder: "https://schema.org/ItemListOrderAscending",
+
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          item: {
+            "@type": "Person",
+            name: "Dr. Vandana Bansal",
+            jobTitle: "Infertility & IVF Specialist",
+            description:
+              "MS, D.Phil (Gold Medalist), DGO, FCGP. Infertility and IVF Specialist at Arpit Test Tube Baby Centre.",
+            image: `${SITE_URL}/images/IVFTeamPic/DrVandanaPic.jpg`,
+            worksFor: {
+              "@id": `${SITE_URL}/#clinic`,
+            },
+          },
+        },
+
+        {
+          "@type": "ListItem",
+          position: 2,
+          item: {
+            "@type": "Person",
+            name: "Dr. Arpit Bansal",
+            jobTitle: "Laparoscopic Surgeon",
+            description:
+              "MBBS, MS, FMAS, FCS. Laparoscopic Surgeon at Arpit Test Tube Baby Centre.",
+            image: `${SITE_URL}/images/IVFTeamPic/DrArpitPic.png`,
+            worksFor: {
+              "@id": `${SITE_URL}/#clinic`,
+            },
+          },
+        },
+
+        {
+          "@type": "ListItem",
+          position: 3,
+          item: {
+            "@type": "Person",
+            name: "Mrs. Mamta Tiwari",
+            jobTitle: "IVF Laboratory",
+            description:
+              "M.Sc. (Medical Microbiology). IVF Laboratory professional at Arpit Test Tube Baby Centre.",
+            image: `${SITE_URL}/images/IVFTeamPic/MrsMamtaPic.jpg`,
+            worksFor: {
+              "@id": `${SITE_URL}/#clinic`,
+            },
+          },
+        },
+
+        {
+          "@type": "ListItem",
+          position: 4,
+          item: {
+            "@type": "Person",
+            name: "Dr. Anjula Sahai",
+            jobTitle: "Senior Gynaecologist",
+            description:
+              "MBBS, DGO, FCPS. Senior Gynaecologist at Arpit Test Tube Baby Centre.",
+            image: `${SITE_URL}/images/IVFTeamPic/DrAnjulaPic.png`,
+            worksFor: {
+              "@id": `${SITE_URL}/#clinic`,
+            },
+          },
+        },
+
+        {
+          "@type": "ListItem",
+          position: 5,
+          item: {
+            "@type": "Person",
+            name: "Dr. Sakshi Bansal",
+            jobTitle: "Paediatrician",
+            description:
+              "MBBS, MD (Paediatrics). Paediatrician at Arpit Test Tube Baby Centre.",
+            image: `${SITE_URL}/images/IVFTeamPic/DrSakshiPic.jpg`,
+            worksFor: {
+              "@id": `${SITE_URL}/#clinic`,
+            },
+          },
+        },
+
+        {
+          "@type": "ListItem",
+          position: 6,
+          item: {
+            "@type": "Person",
+            name: "Dr. Harshit Bansal",
+            jobTitle: "Radiologist",
+            description:
+              "MBBS, MD Radio Diagnosis (UCMS). Radiologist at Arpit Test Tube Baby Centre.",
+            image: `${SITE_URL}/images/IVFTeamPic/DrHarshitPic.jpg`,
+            worksFor: {
+              "@id": `${SITE_URL}/#clinic`,
+            },
+          },
+        },
+
+        {
+          "@type": "ListItem",
+          position: 7,
+          item: {
+            "@type": "Person",
+            name: "Dr. Shipra Verma",
+            jobTitle: "Gynaecologist",
+            description:
+              "MD, CGO, OBS & Gynae. Gynaecologist at Arpit Test Tube Baby Centre.",
+            image: `${SITE_URL}/images/IVFTeamPic/DrShipraPic.jpg`,
+            worksFor: {
+              "@id": `${SITE_URL}/#clinic`,
+            },
+          },
+        },
+      ],
+    },
+  ],
+};
+
+
 
 type TeamMember = {
   name: string;
@@ -164,6 +390,14 @@ export default function OurTeam() {
 
   return (
     <main className="overflow-hidden bg-white text-gray-800">
+
+  <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(teamSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+
       {/* Hero Section */}
       <section className="relative isolate overflow-hidden bg-[#fff7f8]">
         <div className="absolute -right-32 -top-32 h-[420px] w-[420px] rounded-full bg-rose-200/40 blur-[90px]" />
@@ -409,9 +643,8 @@ export default function OurTeam() {
                 return (
                   <div
                     key={item.title}
-                    className={`rounded-3xl border border-rose-100 bg-[#fff8f9] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-rose-300 hover:shadow-xl hover:shadow-rose-900/5 ${
-                      index === 2 ? "sm:col-span-2" : ""
-                    }`}
+                    className={`rounded-3xl border border-rose-100 bg-[#fff8f9] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-rose-300 hover:shadow-xl hover:shadow-rose-900/5 ${index === 2 ? "sm:col-span-2" : ""
+                      }`}
                   >
                     <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-800 text-white shadow-lg shadow-rose-900/15">
                       <Icon size={25} />
