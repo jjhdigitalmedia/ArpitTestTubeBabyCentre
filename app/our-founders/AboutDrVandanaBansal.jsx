@@ -1,5 +1,3 @@
-import React from "react";
-
 const AboutDrVandanaBansal = ({ data }) => {
     const sections = {
         introduction: { title: "Introduction", subtitle: "A journey of dedication and service", Component: Introduction },

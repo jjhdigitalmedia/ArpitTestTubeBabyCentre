@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import GalleryClient from "./GalleryClient";
 
-const SITE_URL = "https://YOUR-DOMAIN.in";
+const SITE_URL = "https://arpitivf.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

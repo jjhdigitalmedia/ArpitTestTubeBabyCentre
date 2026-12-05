@@ -1,65 +1,77 @@
-import Image from "next/image";
+
+import TESAClient from "./TESAClient";
+
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title:
+    "TESA Treatment in Prayagraj | Testicular Sperm Aspiration – Arpit IVF",
+
+  description:
+    "Learn about Testicular Sperm Aspiration (TESA) at Arpit Test Tube Baby Centre, Prayagraj. Explore the sperm retrieval procedure and its role in managing certain types of male infertility.",
+
+  keywords: [
+    "TESA Treatment in Prayagraj",
+    "Testicular Sperm Aspiration",
+    "TESA Procedure",
+    "Surgical Sperm Retrieval",
+    "TESA for Male Infertility",
+    "TESA for IVF and ICSI",
+    "Male Infertility Treatment in Prayagraj",
+    "Arpit Test Tube Baby Centre",
+  ],
+
+  alternates: {
+    canonical:
+      "https://arpitivf.com/fertility-tests/testicular-sperm-aspiration",
+  },
+
+  openGraph: {
+    title:
+      "TESA Treatment in Prayagraj | Testicular Sperm Aspiration – Arpit IVF",
+
+    description:
+      "Explore Testicular Sperm Aspiration (TESA), its procedure and role in male infertility treatment at Arpit Test Tube Baby Centre, Prayagraj.",
+
+    url:
+      "https://arpitivf.com/fertility-tests/testicular-sperm-aspiration",
+
+    siteName: "Arpit Test Tube Baby Centre",
+    type: "website",
+
+    images: [
+      {
+        url: "https://arpitivf.com/images/og/tesa-treatment.jpg",
+        width: 1200,
+        height: 630,
+        alt: "TESA Treatment at Arpit Test Tube Baby Centre, Prayagraj",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "TESA Treatment in Prayagraj | Arpit IVF Centre",
+
+    description:
+      "Learn about Testicular Sperm Aspiration and surgical sperm retrieval for male infertility.",
+
+    images: [
+      "https://arpitivf.com/images/og/tesa-treatment.jpg",
+    ],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const TESA = () => {
   return (
     <div className="flex mx-auto flex-wrap p-10 pl-28 my-20 justify-between md:w-11/12 items-cente">
-      <div className="md:w-1/2">
-        <h1 className="text-2xl md:text-4xl my-4 font-medium">
-          TESA (Testicular Sperm Aspiration and Cryopreservation)
-        </h1>
-        <p>
-          TESA is a procedure to extract sperm directly from the testes for men
-          with non-obstructive azoospermia or other severe male infertility
-          issues.
-        </p>
-        <h2 className="text-2xl my-6">
-          Who Can Benefit from Embryo Donation?
-        </h2>
-        <ul className="list-disc">
-          <li>Men with no sperm in their semen</li>
-          <li>Men with non-obstructive azoospermia</li>
-          <li>Cancer survivors with impaired sperm production</li>
-        </ul>
-        <h2 className="text-2xl my-4">Procedure Overview</h2>
-        <ul className="list-disc">
-          <li> Anesthesia: TESA is typically done under local anesthesia.</li>
-          <li>
-            Sperm Extraction: A fine needle is inserted into the testes to
-            aspirate tissue containing sperm.
-          </li>
-          <li>
-            Sperm Processing: The sample is examined, and viable sperm are
-            isolated.
-          </li>
-        </ul>
-        <h2 className="text-2xl my-4">Advantages:</h2>
-        <ul className="list-disc">
-          <li>Minimally invasive.</li>
-          <li>Effective in cases of non-obstructive azoospermia.</li>
-          <li>Allows genetic parenthood.</li>
-        </ul>
-        <h2 className="text-2xl my-4">Disadvantages:</h2>
-        <ul className="list-disc">
-          <li>May require multiple attempts.</li>
-          <li>Risk of discomfort or swelling.</li>
-          <li>Lower sperm retrieval rate compared to other methods.</li>
-        </ul>
-        <h3 className="text-2xl font-semibold my-4">Success Rate:</h3>
-        <p>
-          TESA has a sperm retrieval success rate of around 40-50%. When
-          combined with ICSI, the overall pregnancy rate is approximately
-          30-50% per cycle.
-        </p>
-      </div>
-      <div>
-        <Image
-          src="/images/lab0.png"
-          alt="TESA procedure and fertility laboratory"
-          width={700}
-          height={500}
-          className="w-full object-cover border-8 border-white rounded-2xl"
-        />
-      </div>
+    <TESAClient/>
     </div>
   );
 };
