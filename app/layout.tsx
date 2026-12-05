@@ -3,7 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import NavigationBar from "./Components/NavigationBar";
 import Footer from "./Components/Footer";
-import Breadcrumb from "./Components/Breadcrumb";
+// import Breadcrumb from "./Components/Breadcrumb";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <NavigationBar/>
-        <Breadcrumb/>
+        {/* <Breadcrumb/> */}
         {children}
         <Footer/>
         </body>
