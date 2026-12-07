@@ -22,28 +22,28 @@ import MoreIcon from "../../public/MoreIcon.png";
 const TreatmentData = [
   {
     img: iui,
-    link: "/treatments/iui",
+    link: "/infertility-treatments/intrauterine-insemination",
     heading: "IUI Treatment",
     description:
       "A fertility treatment that helps sperm reach the egg more effectively.",
   },
   {
     img: IVFet,
-    link: "/treatments/ivf-et",
+    link: "/infertility-treatments/in-vitro-fertilization-ivf-treatment",
     heading: "IVF-ET",
     description:
       "An advanced fertility procedure involving fertilisation outside the body.",
   },
   {
     img: icsi,
-    link: "/treatments/icsi",
+    link: "/infertility-treatments/intracytoplasmic-sperm-injection",
     heading: "ICSI Treatment",
     description:
       "A specialised technique where a single sperm is injected into an egg.",
   },
   {
     img: IMSI,
-    link: "/treatments/imsi",
+    link: "/infertility-treatments/intracytoplasmic-morphologically-selected-sperm-Injection",
     heading: "IMSI Treatment",
     description:
       "Advanced sperm selection using high-magnification imaging.",
@@ -57,17 +57,17 @@ const TreatmentData = [
   },
   {
     img: lasehatching,
-    link: "/treatments/laser-assisted",
+    link: "/infertility-treatments/laser-assisted-hatching",
     heading: "Laser Assisted Hatching",
     description:
       "A specialised laboratory technique used in selected IVF cases.",
   },
   {
     img: Sonography,
-    link: "/treatments/sonography",
-    heading: "Sonography",
+    link: "/fertility-tests/ai-semen-analysis",
+    heading: "AI Semen Analysis",
     description:
-      "Ultrasound imaging to support reproductive and pregnancy assessment.",
+      "AI Semen Analysis",
   },
 ];
 
