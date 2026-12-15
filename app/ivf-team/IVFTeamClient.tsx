@@ -282,13 +282,6 @@ const teamMembers: TeamMember[] = [
     number: "02",
   },
   {
-    name: "Mrs. Mamta Tiwari",
-    qualification: "M.Sc. (Medical Microbiology)",
-    designation: "IVF Laboratory",
-    image: "/images/IVFTeamPic/MrsMamtaPic.jpg",
-    number: "03",
-  },
-  {
     name: "Dr. Anjula Sahai",
     qualification: "MBBS, DGO, FCPS",
     designation: "Senior Gynaecologist",
@@ -308,6 +301,13 @@ const teamMembers: TeamMember[] = [
     designation: "Radiologist",
     image: "/images/IVFTeamPic/DrHarshitPic.jpg",
     number: "06",
+  },
+  {
+    name: "Mrs. Mamta Tiwari",
+    qualification: "M.Sc. (Medical Microbiology)",
+    designation: "IVF Laboratory",
+    image: "/images/IVFTeamPic/MrsMamtaPic.jpg",
+    number: "03",
   },
   {
     name: "Dr. Shipra Verma",
