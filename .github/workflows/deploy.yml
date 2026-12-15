@@ -1,4 +1,33 @@
 
+# name: Deploy Arpit IVF to VPS
+
+# on:
+#   push:
+#     branches:
+#       - main
+
+# jobs:
+#   deploy:
+#     runs-on: ubuntu-latest
+
+#     steps:
+#       - name: Deploy to VPS
+#         uses: appleboy/ssh-action@v1.2.0
+#         with:
+#           host: ${{ secrets.VPS_HOST }}
+#           username: ${{ secrets.VPS_USER }}
+#           key: ${{ secrets.VPS_SSH_KEY }}
+#           script: |
+#             set -e
+#             cd /var/www/arpittesttubebaby/ArpitTestTubeBabyCentre
+#             git pull --ff-only origin main
+#             npm ci
+#             npm run build
+#             pm2 restart arpit-ivf --update-env
+#             pm2 save
+
+
+
 name: Deploy Arpit IVF to VPS
 
 on:
@@ -11,12 +40,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Prepare SSH Key
+        id: sshkey
+        env:
+          SSH_KEY_B64: ${{ secrets.VPS_SSH_KEY_B64 }}
+        run: |
+          {
+            echo 'key<<EOF'
+            printf '%s' "$SSH_KEY_B64" | base64 --decode
+            echo
+            echo 'EOF'
+          } >> "$GITHUB_OUTPUT"
+
       - name: Deploy to VPS
         uses: appleboy/ssh-action@v1.2.0
         with:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USER }}
-          key: ${{ secrets.VPS_SSH_KEY }}
+          key: ${{ steps.sshkey.outputs.key }}
           script: |
             set -e
             cd /var/www/arpittesttubebaby/ArpitTestTubeBabyCentre
