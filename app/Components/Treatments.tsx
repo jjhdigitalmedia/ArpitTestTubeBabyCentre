@@ -95,7 +95,7 @@ const Treatements = () => {
           <h2 className="font-asap text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
             Specialized{" "}
             <span className="text-rose-800">
-              Fertility Treatments
+              Fertility Treatmentss
             </span>
           </h2>
 
