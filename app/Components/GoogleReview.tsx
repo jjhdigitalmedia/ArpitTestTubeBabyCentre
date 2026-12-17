@@ -31,12 +31,11 @@ interface StarRatingProps {
 
 // Reviews Data
 const reviews: Review[] = [
-  { id: 1, name: "Satyam Mishra", initial: "S", color: "bg-violet-300", date: "1 month ago", review: "Main Katyayani hospital aur Nishi mam ki jitni tareef karu kum hai.. unhone mujhe vo khushi di hai jiska main kabse intezar kar rahi thi... Aaj mera 9 month chal r", rating: 5 },
+  { id: 1, name: "Dharmraj Bhartiya", initial: "P", color: "bg-sky-700", date: "2 months ago", review: "My wife taking medicine for thyroid by dr vandana mam and she is feeling better she is suffering by headache and abdomen pain now she is fine tx to madam for all", rating: 5 },
   { id: 2, name: "Sanjeet Kumar", initial: "S", color: "bg-pink-500", date: "1 month ago", review: "I have great experience with Dr vandana she done opretion of my wife now she is fine now iam discharge from hospital tx to mam", rating: 5 },
   { id: 3, name: "Jay Yadav", initial: "K", color: "bg-teal-900", date: "10 weeks ago", review: "I visit to jeevan jyoti hospital and Dr. Vandana Bansal has treated very well and outstanding. I highly recommend to as per my experience outstanding", rating: 5 },
   { id: 4, name: "Poonal Suri", initial: "A", color: "bg-orange-400", date: "1 month ago", review: "My delivery done by Dr vandana bansal now I and my baby is very 👍 good and also tx to madam and all staff very competitive and best service tx again", rating: 5 },
   { id: 5, name: "Sandeep Kumar", initial: "M", color: "bg-pink-700", date: "1 month ago", review: "Dr vandna mam given medicine for my sister in law now she is best I am belong from karchana and many patients are cae for there treatment minimum cost and best security services", rating: 5 },
-  { id: 6, name: "Dharmraj Bhartiya", initial: "P", color: "bg-sky-700", date: "2 months ago", review: "My wife taking medicine for thyroid by dr vandana mam and she is feeling better she is suffering by headache and abdomen pain now she is fine tx to madam for all", rating: 5 },
 ];
 
 function StarRating({ rating = 5 }: StarRatingProps) {
