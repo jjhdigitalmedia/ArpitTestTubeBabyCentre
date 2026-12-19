@@ -36,15 +36,15 @@ import Image from "next/image";
 // import ConferenceI from "/images/gallery/EventsConferences/ConferenceI.jpeg";
 // import ConferenceJ from "/images/gallery/EventsConferences/ConferenceJ.jpg";
 
-const IVFLabA = "/images/gallery/IVFLab/IVFLabA.jpg";
-const IVFLabB = "/images/gallery/IVFLab/IVFLabB.jpg";
-const IVFLabC = "/images/gallery/IVFLab/IVFLabC.png";
-const IVFLabD = "/images/gallery/IVFLab/IVFLabD.jpg";
-const IVFLabE = "/images/gallery/IVFLab/IVFLabE.jpg";
-const IVFLabF = "/images/gallery/IVFLab/IVFLabF.jpg";
-const IVFLabG = "/images/gallery/IVFLab/IVFLabG.jpg";
-const IVFLabH = "/images/gallery/IVFLab/IVFLabH.png";
-const IVFLabI = "/images/gallery/IVFLab/IVFLabI.jpg";
+const IVFLabA = "/images/gallery/IVFLab/IVFLabA.JPG";
+// const IVFLabB = "/images/gallery/IVFLab/IVFLabB.jpg";
+// const IVFLabC = "/images/gallery/IVFLab/IVFLabC.png";
+// const IVFLabD = "/images/gallery/IVFLab/IVFLabD.jpg";
+// const IVFLabE = "/images/gallery/IVFLab/IVFLabE.jpg";
+// const IVFLabF = "/images/gallery/IVFLab/IVFLabF.jpg";
+// const IVFLabG = "/images/gallery/IVFLab/IVFLabG.jpg";
+// const IVFLabH = "/images/gallery/IVFLab/IVFLabH.png";
+// const IVFLabI = "/images/gallery/IVFLab/IVFLabI.jpg";
 
 // import HospitalA from "/images/gallery/HospitalClinic/HospitalA.jpeg";
 // import HospitalB from "/images/gallery/HospitalClinic/HospitalB.jpeg";
@@ -79,14 +79,14 @@ const galleryItems: GalleryItem[] = [
   //   // { id: 7, src: G, category: "Awards & Felicitations", title: "" },
 
   { id: 12, src: IVFLabA, category: "IVF Lab", title: "" },
-  { id: 13, src: IVFLabB, category: "IVF Lab", title: "" },
-  { id: 14, src: IVFLabC, category: "IVF Lab", title: "" },
-  { id: 15, src: IVFLabD, category: "IVF Lab", title: "" },
-  { id: 16, src: IVFLabE, category: "IVF Lab", title: "" },
-  { id: 17, src: IVFLabF, category: "IVF Lab", title: "" },
-  { id: 18, src: IVFLabG, category: "IVF Lab", title: "" },
-  { id: 19, src: IVFLabH, category: "IVF Lab", title: "" },
-  { id: 20, src: IVFLabI, category: "IVF Lab", title: "" },
+  // { id: 13, src: IVFLabB, category: "IVF Lab", title: "" },
+  // { id: 14, src: IVFLabC, category: "IVF Lab", title: "" },
+  // { id: 15, src: IVFLabD, category: "IVF Lab", title: "" },
+  // { id: 16, src: IVFLabE, category: "IVF Lab", title: "" },
+  // { id: 17, src: IVFLabF, category: "IVF Lab", title: "" },
+  // { id: 18, src: IVFLabG, category: "IVF Lab", title: "" },
+  // { id: 19, src: IVFLabH, category: "IVF Lab", title: "" },
+  // { id: 20, src: IVFLabI, category: "IVF Lab", title: "" },
 
   //   { id: 21, src: OTA, category: "OT", title: "" },
   //   { id: 22, src: OTB, category: "OT", title: "" },
@@ -124,6 +124,7 @@ const categories = [
   "All",
   "Hospital",
   "Awards & Felicitations",
+  "Arpit IVF Foundation Day 2026",
   "IVF Lab",
   "Old",
   "Events & Conferences",
@@ -319,5 +320,6 @@ export default function GalleryClient() {
         </div>
       )}
     </main>
+    
   );
 }
