@@ -3,27 +3,39 @@
 import React, { useMemo, useState } from "react";
 import Image from "next/image";
 
-// import A from "/images/gallery/AwardsPhotos/A.jpg";
-// import B from "/images/gallery/AwardsPhotos/B.jpg";
-// import C from "/images/gallery/AwardsPhotos/C.jpg";
-// import D from "/images/gallery/AwardsPhotos/D.jpg";
-// import E from "/images/gallery/AwardsPhotos/E.jpg";
-// import F from "/images/gallery/AwardsPhotos/F.jpg";
-// import H from "/images/gallery/AwardsPhotos/H.jpeg";
-// import I from "/images/gallery/AwardsPhotos/I.jpeg";
-// import J from "/images/gallery/AwardsPhotos/J.jpg";
-// import K from "/images/gallery/AwardsPhotos/K.jpg";
+// import A from "/images/Gallery/AwardsPhotos/A.jpg";
+const A = "/images/Gallery/AwardsPhotos/A.jpg"
+const B ="/images/Gallery/AwardsPhotos/B.jpg";
+const C ="/images/Gallery/AwardsPhotos/C.jpg";
+const D ="/images/Gallery/AwardsPhotos/D.jpg";
+const E ="/images/Gallery/AwardsPhotos/E.jpg";
+const F ="/images/Gallery/AwardsPhotos/F.jpg";
+const G ="/images/Gallery/AwardsPhotos/G.jpg";
+const H ="/images/Gallery/AwardsPhotos/H.jpeg";
+const I ="/images/Gallery/AwardsPhotos/I.jpeg";
+const J ="/images/Gallery/AwardsPhotos/J.jpg";
+const K ="/images/Gallery/AwardsPhotos/K.jpg";
 
-// import G from "/images/gallery/AwardsPhotos/G.jpg";
+const OldA = "/images/gallery/Old/OldA.jpg";
+const OldB = "/images/gallery/Old/OldB.jpg";
+const OldC = "/images/gallery/Old/OldC.jpeg";
+const OldD = "/images/gallery/Old/OldD.jpeg";
 
-// import OldA from "/images/gallery/Old/OldA.jpg";
-// import OldB from "/images/gallery/Old/OldB.jpg";
-// import OldC from "/images/gallery/Old/OldC.jpeg";
-// import OldD from "/images/gallery/Old/OldD.jpeg";
-
-// import OTA from "/images/gallery/OT/OTA.jpg";
-// import OTB from "/images/gallery/OT/OTB.png";
-// import OTC from "/images/gallery/OT/OTC.jpeg";
+const IVFFoundationA = "/images/gallery/IVFFoundationDay/IVFFoundationA.jpg";
+const IVFFoundationB = "/images/gallery/IVFFoundationDay/IVFFoundationB.jpg";
+const IVFFoundationC = "/images/gallery/IVFFoundationDay/IVFFoundationC.jpg";
+const IVFFoundationD = "/images/gallery/IVFFoundationDay/IVFFoundationD.jpg";
+const IVFFoundationE = "/images/gallery/IVFFoundationDay/IVFFoundationE.jpg";
+const IVFFoundationF = "/images/gallery/IVFFoundationDay/IVFFoundationF.jpg";
+const IVFFoundationG = "/images/gallery/IVFFoundationDay/IVFFoundationG.jpg";
+const IVFFoundationH = "/images/gallery/IVFFoundationDay/IVFFoundationH.jpg";
+const IVFFoundationI = "/images/gallery/IVFFoundationDay/IVFFoundationI.jpg";
+const IVFFoundationJ = "/images/gallery/IVFFoundationDay/IVFFoundationJ.jpg";
+const IVFFoundationK = "/images/gallery/IVFFoundationDay/IVFFoundationK.jpg";
+const IVFFoundationL = "/images/gallery/IVFFoundationDay/IVFFoundationL.jpg";
+const IVFFoundationM = "/images/gallery/IVFFoundationDay/IVFFoundationM.jpg";
+const IVFFoundationN = "/images/gallery/IVFFoundationDay/IVFFoundationN.jpg";
+const IVFFoundationO = "/images/gallery/IVFFoundationDay/IVFFoundationO.jpg";
 
 // import ConferenceA from "/images/gallery/EventsConferences/ConferenceA.jpg";
 // import ConferenceB from "/images/gallery/EventsConferences/ConferenceB.jpg";
@@ -36,21 +48,34 @@ import Image from "next/image";
 // import ConferenceI from "/images/gallery/EventsConferences/ConferenceI.jpeg";
 // import ConferenceJ from "/images/gallery/EventsConferences/ConferenceJ.jpg";
 
-const IVFLabA = "/images/gallery/IVFLab/IVFLabA.JPG";
-// const IVFLabB = "/images/gallery/IVFLab/IVFLabB.jpg";
-// const IVFLabC = "/images/gallery/IVFLab/IVFLabC.png";
-// const IVFLabD = "/images/gallery/IVFLab/IVFLabD.jpg";
-// const IVFLabE = "/images/gallery/IVFLab/IVFLabE.jpg";
-// const IVFLabF = "/images/gallery/IVFLab/IVFLabF.jpg";
-// const IVFLabG = "/images/gallery/IVFLab/IVFLabG.jpg";
-// const IVFLabH = "/images/gallery/IVFLab/IVFLabH.png";
-// const IVFLabI = "/images/gallery/IVFLab/IVFLabI.jpg";
+const IVFLabA = "/images/Gallery/IVFLab/IVFLabA.JPG";
+const IVFLabB = "/images/Gallery/IVFLab/IVFLabB.jpg";
+const IVFLabC = "/images/Gallery/IVFLab/IVFLabC.png";
+const IVFLabD = "/images/Gallery/IVFLab/IVFLabD.jpg";
+const IVFLabE = "/images/Gallery/IVFLab/IVFLabE.jpg";
+const IVFLabF = "/images/Gallery/IVFLab/IVFLabF.jpg";
+const IVFLabG = "/images/Gallery/IVFLab/IVFLabG.jpg";
+const IVFLabH = "/images/Gallery/IVFLab/IVFLabH.png";
+const IVFLabI = "/images/Gallery/IVFLab/IVFLabI.jpg";
 
-// import HospitalA from "/images/gallery/HospitalClinic/HospitalA.jpeg";
-// import HospitalB from "/images/gallery/HospitalClinic/HospitalB.jpeg";
-// import HospitalC from "/images/gallery/HospitalClinic/HospitalC.jpg";
-// import HospitalD from "/images/gallery/HospitalClinic/HospitalD.jpg";
-// import HospitalE from "/images/gallery/HospitalClinic/HospitalE.jpg";
+
+// import IVFLabA from "/images/Gallery/IVFLab/IVFLabA.JPG";
+// const IVFLabB = "/images/Gallery/IVFLab/IVFLabB.jpg";
+// const IVFLabC = "/images/Gallery/IVFLab/IVFLabC.png";
+// const IVFLabD = "/images/Gallery/IVFLab/IVFLabD.jpg";
+// const IVFLabE = "/images/Gallery/IVFLab/IVFLabE.jpg";
+// const IVFLabF = "/images/Gallery/IVFLab/IVFLabF.jpg";
+// const IVFLabG = "/images/Gallery/IVFLab/IVFLabG.jpg";
+// const IVFLabH = "/images/Gallery/IVFLab/IVFLabH.png";
+// const IVFLabI = "/images/Gallery/IVFLab/IVFLabI.jpg";
+
+
+
+const HospitalA = "/images/gallery/HospitalClinic/HospitalA.jpeg";
+const HospitalB = "/images/gallery/HospitalClinic/HospitalB.jpeg";
+const HospitalC = "/images/gallery/HospitalClinic/HospitalC.jpg";
+const HospitalD = "/images/gallery/HospitalClinic/HospitalD.jpg";
+const HospitalE = "/images/gallery/HospitalClinic/HospitalE.jpg";
 
 // import SocialActA from "/images/gallery/SocialActivities/SocialActA.jpg";
 // import SocialActB from "/images/gallery/SocialActivities/SocialActB.jpg";
@@ -66,53 +91,54 @@ type GalleryItem = {
 };
 
 const galleryItems: GalleryItem[] = [
-  //   { id: 1, src: A, category: "Awards & Felicitations", title: "" },
-  //   { id: 2, src: B, category: "Awards & Felicitations", title: "" },
-  //   { id: 3, src: C, category: "Awards & Felicitations", title: "" },
-  //   { id: 4, src: D, category: "Awards & Felicitations", title: "" },
-  //   { id: 5, src: E, category: "Awards & Felicitations", title: "" },
-  //   { id: 6, src: F, category: "Awards & Felicitations", title: "" },
-  //   { id: 8, src: H, category: "Awards & Felicitations", title: "" },
-  //   { id: 9, src: I, category: "Awards & Felicitations", title: "" },
-  //   { id: 10, src: J, category: "Awards & Felicitations", title: "" },
-  //   { id: 11, src: K, category: "Awards & Felicitations", title: "" },
-  //   // { id: 7, src: G, category: "Awards & Felicitations", title: "" },
+  { id: 1, src: A, category: "Awards & Felicitations", title: "" },
+  { id: 2, src: B, category: "Awards & Felicitations", title: "" },
+  { id: 3, src: C, category: "Awards & Felicitations", title: "" },
+  { id: 4, src: D, category: "Awards & Felicitations", title: "" },
+  { id: 5, src: E, category: "Awards & Felicitations", title: "" },
+  { id: 6, src: F, category: "Awards & Felicitations", title: "" },
+  { id: 7, src: G, category: "Awards & Felicitations", title: "" },
+  { id: 8, src: H, category: "Awards & Felicitations", title: "" },
+  { id: 9, src: I, category: "Awards & Felicitations", title: "" },
+  { id: 10, src: J, category: "Awards & Felicitations", title: "" },
+  { id: 11, src: K, category: "Awards & Felicitations", title: "" },
 
   { id: 12, src: IVFLabA, category: "IVF Lab", title: "" },
-  // { id: 13, src: IVFLabB, category: "IVF Lab", title: "" },
-  // { id: 14, src: IVFLabC, category: "IVF Lab", title: "" },
-  // { id: 15, src: IVFLabD, category: "IVF Lab", title: "" },
-  // { id: 16, src: IVFLabE, category: "IVF Lab", title: "" },
-  // { id: 17, src: IVFLabF, category: "IVF Lab", title: "" },
-  // { id: 18, src: IVFLabG, category: "IVF Lab", title: "" },
-  // { id: 19, src: IVFLabH, category: "IVF Lab", title: "" },
-  // { id: 20, src: IVFLabI, category: "IVF Lab", title: "" },
+  { id: 13, src: IVFLabB, category: "IVF Lab", title: "" },
+  { id: 14, src: IVFLabC, category: "IVF Lab", title: "" },
+  { id: 15, src: IVFLabD, category: "IVF Lab", title: "" },
+  { id: 16, src: IVFLabE, category: "IVF Lab", title: "" },
+  { id: 17, src: IVFLabF, category: "IVF Lab", title: "" },
+  { id: 18, src: IVFLabG, category: "IVF Lab", title: "" },
+  { id: 19, src: IVFLabH, category: "IVF Lab", title: "" },
+  { id: 20, src: IVFLabI, category: "IVF Lab", title: "" },
 
-  //   { id: 21, src: OTA, category: "OT", title: "" },
-  //   { id: 22, src: OTB, category: "OT", title: "" },
-  //   { id: 23, src: OTC, category: "OT", title: "" },
+    { id: 34, src: HospitalA, category: "Hospital", title: "" },
+    { id: 35, src: HospitalB, category: "Hospital", title: "" },
+    { id: 36, src: HospitalC, category: "Hospital", title: "" },
+    { id: 37, src: HospitalD, category: "Hospital", title: "" },
+    { id: 38, src: HospitalE, category: "Hospital", title: "" },
 
-  //   { id: 24, src: ConferenceA, category: "Events & Conferences", title: "" },
-  //   { id: 25, src: ConferenceB, category: "Events & Conferences", title: "" },
-  //   { id: 26, src: ConferenceC, category: "Events & Conferences", title: "" },
-  //   { id: 27, src: ConferenceD, category: "Events & Conferences", title: "" },
-  //   { id: 28, src: ConferenceE, category: "Events & Conferences", title: "" },
-  //   { id: 29, src: ConferenceF, category: "Events & Conferences", title: "" },
-  //   { id: 30, src: ConferenceG, category: "Events & Conferences", title: "" },
-  //   { id: 31, src: ConferenceH, category: "Events & Conferences", title: "" },
-  //   { id: 32, src: ConferenceI, category: "Events & Conferences", title: "" },
-  //   { id: 33, src: ConferenceJ, category: "Events & Conferences", title: "" },
+    { id: 39, src: OldA, category: "Old", title: "" },
+    { id: 40, src: OldB, category: "Old", title: "" },
+    { id: 41, src: OldC, category: "Old", title: "" },
+    { id: 42, src: OldD, category: "Old", title: "" },
 
-  //   { id: 34, src: HospitalA, category: "Hospital", title: "" },
-  //   { id: 35, src: HospitalB, category: "Hospital", title: "" },
-  //   { id: 36, src: HospitalC, category: "Hospital", title: "" },
-  //   { id: 37, src: HospitalD, category: "Hospital", title: "" },
-  //   { id: 38, src: HospitalE, category: "Hospital", title: "" },
-
-  //   { id: 39, src: OldA, category: "Old", title: "" },
-  //   { id: 40, src: OldB, category: "Old", title: "" },
-  //   { id: 41, src: OldC, category: "Old", title: "" },
-  //   { id: 42, src: OldD, category: "Old", title: "" },
+    { id: 42, src: IVFFoundationA, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationB, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationC, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationD, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationE, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationF, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationG, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationH, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationI, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationJ, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationK, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationL, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationM, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationN, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 42, src: IVFFoundationO, category: "Arpit IVF Foundation Day 2026", title: "" },
 
   //   { id: 43, src: SocialActB, category: "Social Activities", title: "" },
   //   { id: 44, src: SocialActA, category: "Social Activities", title: "" },
@@ -127,7 +153,6 @@ const categories = [
   "Arpit IVF Foundation Day 2026",
   "IVF Lab",
   "Old",
-  "Events & Conferences",
   "Annual Function Arpit IVF",
 ];
 
@@ -208,14 +233,14 @@ export default function GalleryClient() {
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {sortedItems.map((item, index) => (
             <button
-              key={item.id}
+              key={index}
               onClick={() => setSelected(item)}
               className="group relative mb-5 block w-full overflow-hidden rounded-2xl border-[1px] border-gray-300 bg-white text-left shadow-md ring-1 ring-slate-200/70 transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl"
               style={{ animationDelay: `${index * 70}ms` }}
             >
               <Image
                 // src="/DrVandanaPic.jpg"
-                src="/images/Gallery/IVFLab/IVFLabA.jpg"
+                src={item.src}
                 alt={item.title || item.category}
                 width={1200}
                 height={900}
@@ -321,6 +346,6 @@ export default function GalleryClient() {
         </div>
       )}
     </main>
-    
+
   );
 }
