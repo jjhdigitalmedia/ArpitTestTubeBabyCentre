@@ -214,7 +214,8 @@ export default function GalleryClient() {
               style={{ animationDelay: `${index * 70}ms` }}
             >
               <Image
-                src="/images/gallery/IVFLab/IVFLabA.jpg"
+                src="/DrVandanaPic.jpg"
+                // src="/images/gallery/IVFLab/IVFLabA.jpg"
                 alt={item.title || item.category}
                 width={1200}
                 height={900}
