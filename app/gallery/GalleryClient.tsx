@@ -153,7 +153,6 @@ const categories = [
   "Arpit IVF Foundation Day 2026",
   "IVF Lab",
   "Old",
-  "Annual Function Arpit IVF",
 ];
 
 export default function GalleryClient() {
