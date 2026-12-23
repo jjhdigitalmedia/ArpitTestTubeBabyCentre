@@ -16,26 +16,26 @@ const I ="/images/Gallery/AwardsPhotos/I.jpeg";
 const J ="/images/Gallery/AwardsPhotos/J.jpg";
 const K ="/images/Gallery/AwardsPhotos/K.jpg";
 
-const OldA = "/images/gallery/Old/OldA.jpg";
-const OldB = "/images/gallery/Old/OldB.jpg";
-const OldC = "/images/gallery/Old/OldC.jpeg";
-const OldD = "/images/gallery/Old/OldD.jpeg";
+const OldA = "/images/Gallery/Old/OldA.jpg";
+const OldB = "/images/Gallery/Old/OldB.jpg";
+const OldC = "/images/Gallery/Old/OldC.jpeg";
+const OldD = "/images/Gallery/Old/OldD.jpeg";
 
-const IVFFoundationA = "/images/gallery/IVFFoundationDay/IVFFoundationA.jpg";
-const IVFFoundationB = "/images/gallery/IVFFoundationDay/IVFFoundationB.jpg";
-const IVFFoundationC = "/images/gallery/IVFFoundationDay/IVFFoundationC.jpg";
-const IVFFoundationD = "/images/gallery/IVFFoundationDay/IVFFoundationD.jpg";
-const IVFFoundationE = "/images/gallery/IVFFoundationDay/IVFFoundationE.jpg";
-const IVFFoundationF = "/images/gallery/IVFFoundationDay/IVFFoundationF.jpg";
-const IVFFoundationG = "/images/gallery/IVFFoundationDay/IVFFoundationG.jpg";
-const IVFFoundationH = "/images/gallery/IVFFoundationDay/IVFFoundationH.jpg";
-const IVFFoundationI = "/images/gallery/IVFFoundationDay/IVFFoundationI.jpg";
-const IVFFoundationJ = "/images/gallery/IVFFoundationDay/IVFFoundationJ.jpg";
-const IVFFoundationK = "/images/gallery/IVFFoundationDay/IVFFoundationK.jpg";
-const IVFFoundationL = "/images/gallery/IVFFoundationDay/IVFFoundationL.jpg";
-const IVFFoundationM = "/images/gallery/IVFFoundationDay/IVFFoundationM.jpg";
-const IVFFoundationN = "/images/gallery/IVFFoundationDay/IVFFoundationN.jpg";
-const IVFFoundationO = "/images/gallery/IVFFoundationDay/IVFFoundationO.jpg";
+const IVFFoundationA = "/images/Gallery/IVFFoundationDay/IVFFoundationA.jpg";
+const IVFFoundationB = "/images/Gallery/IVFFoundationDay/IVFFoundationB.jpg";
+const IVFFoundationC = "/images/Gallery/IVFFoundationDay/IVFFoundationC.jpg";
+const IVFFoundationD = "/images/Gallery/IVFFoundationDay/IVFFoundationD.jpg";
+const IVFFoundationE = "/images/Gallery/IVFFoundationDay/IVFFoundationE.jpg";
+const IVFFoundationF = "/images/Gallery/IVFFoundationDay/IVFFoundationF.jpg";
+const IVFFoundationG = "/images/Gallery/IVFFoundationDay/IVFFoundationG.jpg";
+const IVFFoundationH = "/images/Gallery/IVFFoundationDay/IVFFoundationH.jpg";
+const IVFFoundationI = "/images/Gallery/IVFFoundationDay/IVFFoundationI.jpg";
+const IVFFoundationJ = "/images/Gallery/IVFFoundationDay/IVFFoundationJ.jpg";
+const IVFFoundationK = "/images/Gallery/IVFFoundationDay/IVFFoundationK.jpg";
+const IVFFoundationL = "/images/Gallery/IVFFoundationDay/IVFFoundationL.jpg";
+const IVFFoundationM = "/images/Gallery/IVFFoundationDay/IVFFoundationM.jpg";
+const IVFFoundationN = "/images/Gallery/IVFFoundationDay/IVFFoundationN.jpg";
+const IVFFoundationO = "/images/Gallery/IVFFoundationDay/IVFFoundationO.jpg";
 
 // import ConferenceA from "/images/gallery/EventsConferences/ConferenceA.jpg";
 // import ConferenceB from "/images/gallery/EventsConferences/ConferenceB.jpg";
@@ -71,11 +71,11 @@ const IVFLabI = "/images/Gallery/IVFLab/IVFLabI.jpg";
 
 
 
-const HospitalA = "/images/gallery/HospitalClinic/HospitalA.jpeg";
-const HospitalB = "/images/gallery/HospitalClinic/HospitalB.jpeg";
-const HospitalC = "/images/gallery/HospitalClinic/HospitalC.jpg";
-const HospitalD = "/images/gallery/HospitalClinic/HospitalD.jpg";
-const HospitalE = "/images/gallery/HospitalClinic/HospitalE.jpg";
+const HospitalA = "/images/Gallery/HospitalClinic/HospitalA.jpeg";
+const HospitalB = "/images/Gallery/HospitalClinic/HospitalB.jpeg";
+const HospitalC = "/images/Gallery/HospitalClinic/HospitalC.jpg";
+const HospitalD = "/images/Gallery/HospitalClinic/HospitalD.jpg";
+const HospitalE = "/images/Gallery/HospitalClinic/HospitalE.jpg";
 
 // import SocialActA from "/images/gallery/SocialActivities/SocialActA.jpg";
 // import SocialActB from "/images/gallery/SocialActivities/SocialActB.jpg";
@@ -113,32 +113,32 @@ const galleryItems: GalleryItem[] = [
   { id: 19, src: IVFLabH, category: "IVF Lab", title: "" },
   { id: 20, src: IVFLabI, category: "IVF Lab", title: "" },
 
-    { id: 34, src: HospitalA, category: "Hospital", title: "" },
-    { id: 35, src: HospitalB, category: "Hospital", title: "" },
-    { id: 36, src: HospitalC, category: "Hospital", title: "" },
-    { id: 37, src: HospitalD, category: "Hospital", title: "" },
-    { id: 38, src: HospitalE, category: "Hospital", title: "" },
+    { id: 21, src: HospitalA, category: "Hospital", title: "" },
+    { id: 22, src: HospitalB, category: "Hospital", title: "" },
+    { id: 23, src: HospitalC, category: "Hospital", title: "" },
+    { id: 24, src: HospitalD, category: "Hospital", title: "" },
+    { id: 25, src: HospitalE, category: "Hospital", title: "" },
 
-    { id: 39, src: OldA, category: "Old", title: "" },
-    { id: 40, src: OldB, category: "Old", title: "" },
-    { id: 41, src: OldC, category: "Old", title: "" },
-    { id: 42, src: OldD, category: "Old", title: "" },
+    { id: 26, src: OldA, category: "Old", title: "" },
+    { id: 27, src: OldB, category: "Old", title: "" },
+    { id: 28, src: OldC, category: "Old", title: "" },
+    { id: 29, src: OldD, category: "Old", title: "" },
 
-    { id: 42, src: IVFFoundationA, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationB, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationC, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationD, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationE, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationF, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationG, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationH, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationI, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationJ, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationK, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationL, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 30, src: IVFFoundationA, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 31, src: IVFFoundationB, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 32, src: IVFFoundationC, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 33, src: IVFFoundationD, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 34, src: IVFFoundationE, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 35, src: IVFFoundationF, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 36, src: IVFFoundationG, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 37, src: IVFFoundationH, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 38, src: IVFFoundationI, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 39, src: IVFFoundationJ, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 40, src: IVFFoundationK, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 41, src: IVFFoundationL, category: "Arpit IVF Foundation Day 2026", title: "" },
     { id: 42, src: IVFFoundationM, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationN, category: "Arpit IVF Foundation Day 2026", title: "" },
-    { id: 42, src: IVFFoundationO, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 43, src: IVFFoundationN, category: "Arpit IVF Foundation Day 2026", title: "" },
+    { id: 44, src: IVFFoundationO, category: "Arpit IVF Foundation Day 2026", title: "" },
 
   //   { id: 43, src: SocialActB, category: "Social Activities", title: "" },
   //   { id: 44, src: SocialActA, category: "Social Activities", title: "" },
